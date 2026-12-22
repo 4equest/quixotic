@@ -1,0 +1,76 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Quixotic Night",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "theme": {
+    "colors": {
+      "frame": [
+        13,
+        15,
+        16
+      ],
+      "frame_inactive": [
+        20,
+        24,
+        24
+      ],
+      "toolbar": [
+        35,
+        37,
+        37
+      ],
+      "tab_text": [
+        240,
+        118,
+        171
+      ],
+      "tab_background_text": [
+        215,
+        215,
+        215
+      ],
+      "bookmark_text": [
+        215,
+        215,
+        215
+      ],
+      "toolbar_button_icon": [
+        215,
+        215,
+        215
+      ],
+      "omnibox_background": [
+        16,
+        19,
+        19
+      ],
+      "omnibox_text": [
+        215,
+        215,
+        215
+      ],
+      "ntp_background": [
+        16,
+        19,
+        19
+      ],
+      "ntp_text": [
+        215,
+        215,
+        215
+      ],
+      "ntp_link": [
+        61,
+        221,
+        216
+      ],
+      "button_background": [
+        2,
+        94,
+        115
+      ]
+    }
+  }
+}

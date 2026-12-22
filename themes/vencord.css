@@ -1,0 +1,148 @@
+/* Quixotic Night • colors only. Keep Vencord layout and individual role colors. */
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx).visual-refresh,
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx),
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount,
+#app-mount :is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) {
+  --background-primary: #101313 !important;
+  --background-secondary: #171B1B !important;
+  --background-secondary-alt: #151818 !important;
+  --background-tertiary: #0D0F10 !important;
+  --background-base-lowest: #0D0F10 !important;
+  --background-base-lower: #151818 !important;
+  --background-base-low: #101313 !important;
+  --background-surface-high: #232525 !important;
+  --background-surface-higher: #272D2D !important;
+  --background-surface-highest: #2D3637 !important;
+  --background-floating: #1C2020 !important;
+  --background-modifier-selected: #025E73AB !important;
+  --background-modifier-hover: #134B6E47 !important;
+  --background-mod-selected: #103336 !important;
+  --background-mod-normal: #134B6E55 !important;
+  --background-mod-subtle: #134B6E30 !important;
+  --background-mentioned: #F076AB18 !important;
+  --background-mentioned-hover: #F076AB28 !important;
+  --background-mention-highlight: #F076AB18 !important;
+  --background-mention-hover: #F076AB28 !important;
+  --channeltextarea-background: #232525 !important;
+  --chat-background-default: #101313 !important;
+  --chat-background: #101313 !important;
+  --input-background: #232525 !important;
+  --input-background-default: #232525 !important;
+  --header-primary: #F3F6F7 !important;
+  --header-secondary: #B0BFC4 !important;
+  --text-normal: #D7D7D7 !important;
+  --text-default: #D7D7D7 !important;
+  --text-link: #89AEBB !important;
+  --text-muted: #98A7A7 !important;
+  --channels-default: #D7D7D7 !important;
+  --interactive-active: #F076AB !important;
+  --interactive-hover: #F7B7D1 !important;
+  --interactive-normal: #D7D7D7 !important;
+  --brand-500: #F076AB !important;
+  --brand-experiment: #F076AB !important;
+  --brand-360: #3DDDD8 !important;
+  --text-brand: #F076AB !important;
+  --text-positive: #2AC68E !important;
+  --text-warning: #EDBD76 !important;
+  --text-danger: #F85858 !important;
+  --status-danger: #F85858 !important;
+  --status-positive: #2AC68E !important;
+  --border-subtle: #134B6E77 !important;
+  --border-normal: #134B6E !important;
+  --scrollbar-thin-thumb: #025E73 !important;
+  --scrollbar-auto-thumb: #025E73 !important;
+  --scrollbar-auto-track: #101313 !important;
+  --focus-primary: #F076AB !important;
+  --mention-foreground: #F076AB !important;
+  --mention-background: #F076AB26 !important;
+  --app-frame-background: #0D0F10 !important;
+  --__header-bar-background: #151818 !important;
+  --custom-channel-members-bg: #151818 !important;
+  --background-code: #151818 !important;
+  --modal-footer-background: #151818 !important;
+  --scrollbar-thin-track: #151818 !important;
+  --background-gradient-highest: #101313 !important;
+  --home-background: #101313 !important;
+  --modal-background: #101313 !important;
+  --bg-surface-raised: #1B2020 !important;
+  --custom-status-bubble-background: #1B2020 !important;
+  --custom-status-bubble-background-color: #1B2020 !important;
+  --card-background-default: #1B2020 !important;
+  --control-secondary-background-default: #232525 !important;
+  --interactive-text-default: #D7D7D7 !important;
+  --input-text-default: #D7D7D7 !important;
+  --control-secondary-text-default: #D7D7D7 !important;
+  --icon-default: #D7D7D7 !important;
+  --text-subtle: #98A7A7 !important;
+  --chat-text-muted: #98A7A7 !important;
+  --channel-icon: #98A7A7 !important;
+  --icon-muted: #98A7A7 !important;
+  --icon-subtle: #98A7A7 !important;
+  --interactive-icon-default: #98A7A7 !important;
+  --input-placeholder-text-default: #98A7A7 !important;
+  --channel-text-area-placeholder: #98A7A7 !important;
+  --text-strong: #F3F6F7 !important;
+  --interactive-icon-hover: #F3F6F7 !important;
+  --interactive-text-hover: #F3F6F7 !important;
+  --icon-strong: #F3F6F7 !important;
+  --text-feedback-info: #3DDDD8 !important;
+  --icon-feedback-info: #3DDDD8 !important;
+  --control-brand-foreground-new: #3DDDD8 !important;
+  --interactive-icon-active: #F076AB !important;
+  --interactive-text-active: #F076AB !important;
+  --__adaptive-focus-ring-color: #F076AB !important;
+  --control-brand-foreground: #F076AB !important;
+  --chat-border: #2D3838 !important;
+  --border-muted: #2D3838 !important;
+  --input-border-default: #2D3838 !important;
+  --background-mod-muted: #FFFFFF08 !important;
+  --message-background-hover: #FFFFFF08 !important;
+  --interactive-background-hover: #134B6E55 !important;
+  --interactive-background-selected: #103336 !important;
+  --interactive-background-active: #103336 !important;
+  --background-mod-strong: #103336 !important;
+  --message-mentioned-background-default: #F076AB18 !important;
+  --message-reacted-background-default: #F076AB18 !important;
+  --message-mentioned-background-hover: #F076AB28 !important;
+  --control-primary-background-default: #F076AB !important;
+  --control-primary-background-hover: #F795BD !important;
+  --control-primary-background-active: #DD689A !important;
+  --control-primary-text-default: #101313 !important;
+  --control-primary-text-hover: #101313 !important;
+  --control-primary-text-active: #101313 !important;
+  --text-link-low-saturation: #89AEBB !important;
+  --text-feedback-positive: #2AC68E !important;
+  --icon-feedback-positive: #2AC68E !important;
+  --text-feedback-critical: #F85858 !important;
+  --icon-feedback-critical: #F85858 !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount :is([class*="markup_"],[class*="messageContent_"],[class*="embedDescription_"]) a:is([href^="https://"],[href^="http://"]):not([class*="mention"]) {
+  color: #89AEBB !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount :is([class*="markup_"],[class*="messageContent_"]) a[href^="http"]:hover {
+  text-decoration: underline !important;
+  text-decoration-color: #89AEBB !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount :is([class^="sidebar_"],[class^="privateChannels_"],[data-list-id="channels"]) {
+  --channels-default: #D7D7D7 !important;
+  --interactive-text-default: #D7D7D7 !important;
+  --channel-icon: #98A7A7 !important;
+  --interactive-icon-default: #98A7A7 !important;
+  --interactive-text-active: #F076AB !important;
+  --interactive-icon-active: #F076AB !important;
+  --text-muted: #98A7A7 !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount :is([class^="sidebar_"],[class^="privateChannels_"],[data-list-id="channels"]) :is([class*="modeSelected_"],[aria-selected="true"],[aria-current="page"]) :is([class^="name_"],[class^="channelName_"],[class^="icon_"]) {
+  color: #F076AB !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount :is(button.vc-btn-primary,button[class^="button_"][class*=" primary_"]) {
+  color: #101313 !important;
+  background-color: #F076AB !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount :is(button.vc-btn-primary,button[class^="button_"][class*=" primary_"]):hover {
+  background-color: #F795BD !important;
+}
+:root:is(.theme-dark,.theme-midnight,.theme-darker,.theme-onyx) #app-mount ::selection {
+  background: #025E73 !important;
+  color: #F3F6F7 !important;
+}

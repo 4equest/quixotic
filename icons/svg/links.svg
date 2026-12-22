@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" stroke-linejoin="round" stroke-linecap="round">
+  <title>Links</title>
+  <g stroke="#F26F97" stroke-width="2">
+    <path d="M4 86V21Q4 16 9 16H40L51 28H99Q104 28 104 33V86Q104 91 99 91H9Q4 91 4 86Z" fill="#F26F97"/>
+    <path d="M4 82V41H62L70 32H104V85Q104 91 98 91H10Q4 91 4 85Z" fill="#1A2022"/>
+    <path d="M16 76 30 52M25 76 39 52" stroke-width="3.5" fill="none"/>
+  </g>
+  <path d="M73 56L76 53A8 8 0 0 1 87 64L83 68 M77 72L74 75A8 8 0 0 1 63 64L67 60 M69 70L81 58" stroke="#F5F6F6" stroke-width="3.5" fill="none"/>
+</svg>

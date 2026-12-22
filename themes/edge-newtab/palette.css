@@ -1,0 +1,12 @@
+:root {
+  --background: #101313;
+  --panel: #232525;
+  --text: #D7D7D7;
+  --active: #F076AB;
+  --inactive: #134B6E;
+  --selected: #025E73;
+  --pinned: #3DDDD8;
+  --ok: #2AC68E;
+  --warning: #F85858;
+  --paused: #A07DDE;
+}

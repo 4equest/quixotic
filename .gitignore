@@ -1,0 +1,12 @@
+/out/
+/deps/
+target/
+node_modules/
+__pycache__/
+.vs/
+.vscode/
+.idea/
+*.log
+*.pdb
+*.obj
+*.vsix

@@ -1,0 +1,31 @@
+body {
+  color-scheme: dark;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Bahnschrift", "Yu Gothic UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main { width: min(72vw, 30rem); text-align: center; }
+#clock {
+  display: block;
+  font-size: min(27vw, 11rem);
+  line-height: 1.05;
+  font-weight: 300;
+  color: var(--active);
+}
+.track { height: 2px; background: var(--selected); margin: clamp(10px, 2vw, 22px) 0; }
+#elapsed { height: 100%; width: 0; background: var(--pinned); }
+.calendar {
+  font-size: clamp(0.7rem, 2vw, 1rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  letter-spacing: .13em;
+}
+#weekday { text-transform: uppercase; color: var(--pinned); }
+@media (max-width: 340px) { .calendar { flex-direction: column; } }

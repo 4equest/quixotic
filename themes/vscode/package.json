@@ -1,0 +1,23 @@
+{
+  "name": "quixotic-night",
+  "publisher": "4equest",
+  "license": "MIT",
+  "displayName": "Quixotic Night",
+  "version": "1.0.0",
+  "description": "A charcoal and rose color theme.",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Quixotic Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/night.json"
+      }
+    ]
+  }
+}

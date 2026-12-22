@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Quixotic Night New Tab"
+  },
+  "title": {
+    "message": "New tab"
+  },
+  "description": {
+    "message": "Shows the time and date on a new tab. Nothing is sent over the network."
+  }
+}

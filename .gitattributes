@@ -1,0 +1,19 @@
+* text=auto
+*.rs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.svg text eol=lf
+*.cur binary
+*.gif binary
+*.ico binary
+*.png binary
+*.ttf binary
+# Published as is, in Shift_JIS.
+calendar/data/syukujitsu.csv -text
+# Rainmeter reads these as UTF-16.
+*.ini -text
+*.inc -text
+*.lua -text

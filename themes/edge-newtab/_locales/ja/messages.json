@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Quixotic Night 新しいタブ"
+  },
+  "title": {
+    "message": "新しいタブ"
+  },
+  "description": {
+    "message": "新しいタブに日付と時刻を表示します。外部との通信はありません。"
+  }
+}

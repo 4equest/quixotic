@@ -1,0 +1,23 @@
+{
+  "name": "Quixotic Night",
+  "background": "#101313",
+  "foreground": "#D7D7D7",
+  "selectionBackground": "#025E73",
+  "cursorColor": "#F076AB",
+  "black": "#232525",
+  "red": "#F85858",
+  "green": "#2AC68E",
+  "yellow": "#EDBD76",
+  "blue": "#69A6DA",
+  "purple": "#A07DDE",
+  "cyan": "#4BC1C5",
+  "white": "#D7D7D7",
+  "brightBlack": "#858F95",
+  "brightRed": "#FF8585",
+  "brightGreen": "#7AE8B2",
+  "brightYellow": "#FFDD9B",
+  "brightBlue": "#8FCAFA",
+  "brightPurple": "#F076AB",
+  "brightCyan": "#3DDDD8",
+  "brightWhite": "#F7FAFA"
+}

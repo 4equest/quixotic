@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 16 16" stroke-linejoin="round" stroke-linecap="round">
+  <title>Games</title>
+  <g stroke="#F8595B" stroke-width="1">
+    <path d="M.55 12.5V3.6Q.55 2.5 1.6 2.5H6L7.5 4H14.4Q15.45 4 15.45 5V12.5Q15.45 13.5 14.4 13.5H1.6Q.55 13.5 .55 12.5Z" fill="#F8595B"/>
+    <path d="M.55 6.5H8L9 5.5H15.45V12.5Q15.45 13.5 14.4 13.5H1.6Q.55 13.5 .55 12.5Z" fill="#1A2022"/>
+    <path d="M3 11.5 5.1 7.7" stroke-width="1.1" fill="none"/>
+  </g>
+  <path d="M8.5 7.5H12.5L13.7 11.6L11.7 10.5H9.3L7.3 11.6Z M9.5 9H9.6 M11.5 9H11.6" stroke="#F5F6F6" stroke-width="1.1" fill="none"/>
+</svg>

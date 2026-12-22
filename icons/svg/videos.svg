@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" stroke-linejoin="round" stroke-linecap="round">
+  <title>Videos</title>
+  <g stroke="#F8595B" stroke-width="2">
+    <path d="M4 86V21Q4 16 9 16H40L51 28H99Q104 28 104 33V86Q104 91 99 91H9Q4 91 4 86Z" fill="#F8595B"/>
+    <path d="M4 82V41H62L70 32H104V85Q104 91 98 91H10Q4 91 4 85Z" fill="#1A2022"/>
+    <path d="M16 76 30 52M25 76 39 52" stroke-width="3.5" fill="none"/>
+  </g>
+  <path d="M66 51.5 87 64 66 76.5 Z" stroke="#F5F6F6" stroke-width="3.5" fill="none"/>
+</svg>
